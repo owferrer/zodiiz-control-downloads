@@ -2,7 +2,7 @@
 
 Programa para Windows que monitora, limpa e otimiza o PC.
 
-## [⬇ Baixar o instalador](https://github.com/owferrer/zodiiz-control-downloads/releases/download/v1.0.0/zodIIzControl-Setup-1.0.0.exe)
+## [⬇ Baixar o instalador](https://github.com/owferrer/zodiiz-control-downloads/raw/main/zodIIzControl-Setup-1.0.0.exe)
 
 **Precisa de:** Windows 10 (versão 1809 ou mais nova) ou Windows 11, 64 bits.
 
